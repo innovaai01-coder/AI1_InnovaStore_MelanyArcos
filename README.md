@@ -46,5 +46,7 @@ No se han confirmado compañeros, PR ni revisiones. No se atribuyen contribucion
 ## Uso de IA
 Se utilizó ChatGPT como apoyo amplio para generar y explicar código, solucionar errores y preparar documentación. La estudiante debe revisar y comprender cada archivo y completar la declaración firmada del informe.
 
-## Demo
-Video o APK: pendiente de agregar el enlace real.
+
+## Video de demostración
+
+[Ver video de funcionamiento de INNOVA STORE](https://drive.google.com/file/d/1IVT_L5UbvWHmn3Wc1tIl7C8BkW_NdGY3/view?usp=sharing)
