@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nombre": "Curso de Manejo de Drones",
+    "descripcion": "Aprende sobre manejo recreativo de drones, simuladores y creación de contenido audiovisual.",
+    "categoria": "Curso",
+    "precio": 120,
+    "imagen": ""
+  },
+  {
+    "id": 2,
+    "nombre": "Diplomado en Perito Avaluador",
+    "descripcion": "Desarrolla conocimientos técnicos para la valoración de bienes y elaboración de informes periciales.",
+    "categoria": "Diplomado",
+    "precio": 280,
+    "imagen": ""
+  },
+  {
+    "id": 3,
+    "nombre": "Diplomado en Docencia Universitaria",
+    "descripcion": "Fortalece tus competencias pedagógicas, metodologías de enseñanza y herramientas educativas.",
+    "categoria": "Diplomado",
+    "precio": 280,
+    "imagen": ""
+  },
+  {
+    "id": 4,
+    "nombre": "Curso de Organización de Eventos DMQ",
+    "descripcion": "Aprende sobre planificación, organización, logística y gestión de eventos en el Distrito Metropolitano de Quito.",
+    "categoria": "Curso",
+    "precio": 120,
+    "imagen": ""
+  }
+]
